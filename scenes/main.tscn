@@ -1,3 +1,24 @@
 [gd_scene format=3 uid="uid://b33nwhbjslaf2"]
 
+[ext_resource type="PackedScene" uid="uid://bwx1jo34tce1m" path="res://scenes/player/player.tscn" id="1_o5qli"]
+
+[sub_resource type="Gradient" id="Gradient_0wfyh"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_sgp6g"]
+gradient = SubResource("Gradient_0wfyh")
+
 [node name="Main" type="Node2D" unique_id=691372955]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1943318060]
+z_index = -1
+position = Vector2(0, 1.5258789e-05)
+scale = Vector2(5, 768.00006)
+texture = SubResource("GradientTexture1D_sgp6g")
+
+[node name="Camera" type="Node2D" parent="." unique_id=1906907887]
+
+[node name="Camera2D" type="Camera2D" parent="Camera" unique_id=1546322195]
+
+[node name="Player" parent="." unique_id=376729201 instance=ExtResource("1_o5qli")]
+position = Vector2(0, 248)

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d1f2nur6wy8wi"]
+
+[ext_resource type="Script" uid="uid://c0wxttnu2r621" path="res://scenes/player/bullet.gd" id="1_2as5g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kel6l"]
+size = Vector2(8, 16)
+
+[sub_resource type="Gradient" id="Gradient_2as5g"]
+colors = PackedColorArray(0, 0.28235295, 0.72156864, 1, 0.35686275, 0.18039216, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_o5qli"]
+gradient = SubResource("Gradient_2as5g")
+
+[node name="Bullet" type="Area2D" unique_id=970793342]
+script = ExtResource("1_2as5g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1541506955]
+shape = SubResource("RectangleShape2D_kel6l")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1428528527]
+position = Vector2(0, 4.7683716e-07)
+scale = Vector2(0.03125, 16.5)
+texture = SubResource("GradientTexture1D_o5qli")
