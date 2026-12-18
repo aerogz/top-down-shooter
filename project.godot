@@ -78,7 +78,7 @@ right={
 )]
 }
 shoot={
-"deadzone": 0.5,
+"deadzone": 0.1,
 "events": [Object(InputEventKey,
 "resource_local_to_scene": false,
 "resource_name": "",

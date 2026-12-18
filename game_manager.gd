@@ -4,11 +4,19 @@ var score: int = 0
 var hp: int = 5
 
 func _ready() -> void:
-	EventBus.health_edit.connect(_edit_health)
+	EventBus.health_edit.connect(edit_health)
+	EventBus.enemy_offscreen.connect(enemy_passed)
+	EventBus.enemy_dead.connect(enemy_died)
 
 func _process(delta: float) -> void:
 	pass
 	
-func _edit_health(by: int) -> void:
+func edit_health(by: int) -> void:
 	hp += by
 	#print("HP: {}", hp)
+	
+func enemy_passed() -> void:
+	EventBus.health_edit.emit(-1)
+	
+func enemy_died() -> void:
+	score += 20
