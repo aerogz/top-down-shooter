@@ -31,7 +31,7 @@ script = ExtResource("2_0wfyh")
 [node name="Timer" type="Timer" parent="EnemyManager" unique_id=689987742]
 unique_name_in_owner = true
 
-[node name="Control" type="Control" parent="." unique_id=1167186262]
+[node name="HUD" type="Control" parent="." unique_id=1167186262]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -44,20 +44,20 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("3_sugp2")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1996318669]
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD" unique_id=1996318669]
 layout_mode = 1
 offset_right = 40.0
 offset_bottom = 40.0
 offset_transform_enabled = true
 offset_transform_position = Vector2(10, 5)
 
-[node name="ScoreLabel" type="Label" parent="Control/VBoxContainer" unique_id=1743320230]
+[node name="ScoreLabel" type="Label" parent="HUD/VBoxContainer" unique_id=1743320230]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
 text = "0"
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="Control" unique_id=78570939]
+[node name="VBoxContainer2" type="VBoxContainer" parent="HUD" unique_id=78570939]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -67,7 +67,7 @@ offset_right = 1149.0
 offset_bottom = 40.0
 grow_horizontal = 0
 
-[node name="HealthLabel" type="Label" parent="Control/VBoxContainer2" unique_id=586919646]
+[node name="HealthLabel" type="Label" parent="HUD/VBoxContainer2" unique_id=586919646]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 24

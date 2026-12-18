@@ -16,6 +16,7 @@ gradient = SubResource("Gradient_8afob")
 gradient = SubResource("Gradient_8afob")
 
 [node name="Player" type="CharacterBody2D" unique_id=376729201]
+z_index = 10
 motion_mode = 1
 script = ExtResource("1_8afob")
 
