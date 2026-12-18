@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dhsh6dm0nvgb0" path="res://scenes/enemy/enemy.gd" id="1_4a83h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_883im"]
-size = Vector2(32, 32)
+size = Vector2(48, 48)
 
 [sub_resource type="Gradient" id="Gradient_4a83h"]
 colors = PackedColorArray(0.8117647, 0.20784314, 0.25490198, 1, 1, 0.24313726, 0.16470589, 1)
