@@ -17,6 +17,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 EventBus="*uid://blqhik74kiixm"
+GameManager="*uid://ckiaeow35d607"
 
 [display]
 
