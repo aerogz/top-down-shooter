@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bwx1jo34tce1m" path="res://scenes/player/player.tscn" id="1_o5qli"]
 [ext_resource type="Script" uid="uid://dm3joe0mm2rqa" path="res://scenes/enemy_manager.gd" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://de2rb37gx0o13" path="res://scenes/hud.gd" id="3_sugp2"]
 
 [sub_resource type="Gradient" id="Gradient_0wfyh"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
@@ -29,5 +30,47 @@ script = ExtResource("2_0wfyh")
 
 [node name="Timer" type="Timer" parent="EnemyManager" unique_id=689987742]
 unique_name_in_owner = true
+
+[node name="Control" type="Control" parent="." unique_id=1167186262]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -576.0
+offset_top = -320.0
+offset_right = -576.0
+offset_bottom = -320.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_sugp2")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=1996318669]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 40.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(10, 5)
+
+[node name="ScoreLable" type="Label" parent="Control/VBoxContainer" unique_id=1743320230]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "0"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Control" unique_id=78570939]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 1088.0
+offset_right = 1149.0
+offset_bottom = 40.0
+grow_horizontal = 0
+
+[node name="HealthLable" type="Label" parent="Control/VBoxContainer2" unique_id=586919646]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "* * * * *"
 
 [connection signal="timeout" from="EnemyManager/Timer" to="EnemyManager" method="_on_timer_timeout"]

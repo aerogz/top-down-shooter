@@ -13,10 +13,11 @@ func _process(delta: float) -> void:
 	
 func edit_health(by: int) -> void:
 	hp += by
-	#print("HP: {}", hp)
+	print(hp)
 	
 func enemy_passed() -> void:
 	EventBus.health_edit.emit(-1)
 	
 func enemy_died() -> void:
 	score += 20
+	EventBus.points_edit.emit()
