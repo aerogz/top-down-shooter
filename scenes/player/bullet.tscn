@@ -21,3 +21,5 @@ shape = SubResource("RectangleShape2D_kel6l")
 position = Vector2(0, 4.7683716e-07)
 scale = Vector2(0.03125, 16.5)
 texture = SubResource("GradientTexture1D_o5qli")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

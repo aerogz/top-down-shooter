@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b33nwhbjslaf2"]
 
 [ext_resource type="PackedScene" uid="uid://bwx1jo34tce1m" path="res://scenes/player/player.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://dm3joe0mm2rqa" path="res://scenes/enemy_manager.gd" id="2_0wfyh"]
 
 [sub_resource type="Gradient" id="Gradient_0wfyh"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
@@ -22,3 +23,11 @@ texture = SubResource("GradientTexture1D_sgp6g")
 
 [node name="Player" parent="." unique_id=376729201 instance=ExtResource("1_o5qli")]
 position = Vector2(0, 248)
+
+[node name="EnemyManager" type="Node2D" parent="." unique_id=2002421595]
+script = ExtResource("2_0wfyh")
+
+[node name="Timer" type="Timer" parent="EnemyManager" unique_id=689987742]
+unique_name_in_owner = true
+
+[connection signal="timeout" from="EnemyManager/Timer" to="EnemyManager" method="_on_timer_timeout"]
