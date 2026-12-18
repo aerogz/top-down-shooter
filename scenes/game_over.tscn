@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dcper5ye8g3nh"]
+
+[ext_resource type="Script" uid="uid://colj6s13rbuyl" path="res://scenes/game_over.gd" id="1_xeevv"]
+
+[node name="Game Over" type="Control" unique_id=1705725144]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xeevv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1632680513]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1593547254]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1627367614]
+layout_mode = 2
+text = "Game Over"
+
+[node name="Restart" type="Button" parent="VBoxContainer" unique_id=1336734200]
+layout_mode = 2
+text = "Restart"
+
+[connection signal="pressed" from="VBoxContainer/Restart" to="." method="_on_restart_pressed"]

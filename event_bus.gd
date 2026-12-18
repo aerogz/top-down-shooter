@@ -8,3 +8,4 @@ signal enemy_offscreen()
 signal points_edit()
 
 signal game_over()
+signal restart()
